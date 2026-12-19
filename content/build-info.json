@@ -1,10 +1,10 @@
 {
   "app": "HiyokonikiBlog",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "build": "dev",
   "commit": "dev",
   "environment": "development",
-  "buildDate": "2026/11/22 18:45:25 JST",
+  "buildDate": "2026/12/20 01:33:11 JST",
   "test": {
     "status": "PASSED",
     "total": 100,
